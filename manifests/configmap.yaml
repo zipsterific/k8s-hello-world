@@ -7,6 +7,6 @@ data:
     <html>
       <body style="font-family: sans-serif; text-align: center; margin-top: 50px;">
         <h1>Hello World from Kubernetes + GitOps!</h1>
-        <p>Version: 1.0</p>
+        <p>Version: 2.0 - Automated Deploy!</p>
       </body>
     </html>
